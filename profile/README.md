@@ -2,7 +2,7 @@
 
 
 
-*Bachelor of Information Technology|Sept 2023 - Expected 2027*
+*Bachelor of Information Technology | Sept 2023 - Expected 2027*
 <!--
 
 **Here are some ideas to get you started:**
