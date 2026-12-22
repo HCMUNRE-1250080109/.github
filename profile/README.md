@@ -1,4 +1,4 @@
-## Archive src of several courses when i studying at <img src="../assets/HCMUNRE.png" alt="HCMUNRE" width="60" height="60" />HCMUNRE  
+## Archive src of several courses when i studying at <img src="../assets/HCMUNRE.png" alt="HCMUNRE" width="20" height="20" />HCMUNRE  
 
 
 
