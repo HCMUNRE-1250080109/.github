@@ -1,4 +1,4 @@
-## Archive src of several courses when i studying at ![HCMUNRE](./assets/HCMUNRE.png) 
+## Archive src of several courses when i studying at ![HCMUNRE](../assets/HCMUNRE.png) 
 
 *Bachelor of Information Technology|Sept 2023 - Expected 2027*
 <!--
