@@ -1,5 +1,7 @@
 ## Archive src of several courses when i studying at ![HCMUNRE](../assets/HCMUNRE.png) 
-<img src="../assets/logo.png" alt="HCMUNRE" width="60" height="60" />
+
+<img src="../assets/HCMUNRE.png" alt="HCMUNRE" width="60" height="60" />
+
 *Bachelor of Information Technology|Sept 2023 - Expected 2027*
 <!--
 
